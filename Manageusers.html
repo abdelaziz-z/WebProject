@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CampusPulse - Manage Users</title>
+</head>
+<body>
+
+  <header>
+    <h1>CampusPulse</h1>
+    <p><em>Your Campus, Your Events!</em></p>
+    <p><a href="AdminDashboard.html">&laquo; Back to Admin Dashboard</a></p>
+    <hr>
+  </header>
+
+  <main>
+
+    <h2>Manage Users</h2>
+    <p>See everyone on the platform, block accounts and remove users.</p>
+
+    <form action="ManageUsers.html" method="get">
+      <input type="text" name="search" placeholder="Search by name or ID...">
+      <select name="role">
+        <option value="">All Roles</option>
+        <option value="student">Students</option>
+        <option value="organizer">Organizers</option>
+        <option value="admin">Admins</option>
+      </select>
+      <button type="submit">Search</button>
+    </form>
+
+    <br>
+
+    <table border="1" cellpadding="8" cellspacing="0">
+      <tr>
+        <th>ID</th>
+        <th>Full Name</th>
+        <th>Email</th>
+        <th>Role</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+      <tr>
+        <td>20231001</td>
+        <td>Ahmed Hassan</td>
+        <td>ahmed@student.edu</td>
+        <td>Student</td>
+        <td>Active</td>
+        <td>
+          <button type="button">Block</button>
+          <button type="button">Delete</button>
+        </td>
+      </tr>
+      <tr>
+        <td>20231002</td>
+        <td>Sara Ali</td>
+        <td>sara@student.edu</td>
+        <td>Student</td>
+        <td>Active</td>
+        <td>
+          <button type="button">Block</button>
+          <button type="button">Delete</button>
+        </td>
+      </tr>
+      <tr>
+        <td>ORG-01</td>
+        <td>Computer Science Club</td>
+        <td>csclub@campus.edu</td>
+        <td>Organizer</td>
+        <td>Active</td>
+        <td>
+          <button type="button">Block</button>
+          <button type="button">Delete</button>
+        </td>
+      </tr>
+      <tr>
+        <td>20231003</td>
+        <td>Omar Khaled</td>
+        <td>omar@student.edu</td>
+        <td>Student</td>
+        <td>Blocked</td>
+        <td>
+          <button type="button">Unblock</button>
+          <button type="button">Delete</button>
+        </td>
+      </tr>
+    </table>
+
+    <br>
+    <hr>
+
+    <h3>Add an Organizer or Admin</h3>
+    <table border="1" cellpadding="15" cellspacing="0">
+      <tr>
+        <td>
+          <form action="ManageUsers.html" method="post">
+
+            <label for="full_name"><b>Full Name:</b></label><br>
+            <input type="text" id="full_name" name="full_name" required><br><br>
+
+            <label for="email"><b>Email:</b></label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="password"><b>Temporary Password:</b></label><br>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <label for="new_role"><b>Role:</b></label><br>
+            <select id="new_role" name="new_role">
+              <option value="organizer">Organizer</option>
+              <option value="admin">Admin</option>
+            </select><br><br>
+
+            <button type="submit">Add User</button>
+            <button type="reset">Clear</button>
+          </form>
+        </td>
+      </tr>
+    </table>
+
+  </main>
+
+  <hr>
+  <footer>
+    <p><em>Explore. Participate. Connect.</em></p>
+  </footer>
+
+</body>
+</html>

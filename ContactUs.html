@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>CampusPulse - Contact Us</title>
+</head>
+<body>
+
+  
+  <header>
+    <h1>CampusPulse</h1>
+    <p><em>Your Campus, Your Events!</em></p>
+
+    <nav>
+      <a href="Homepage.html">Home</a> |
+      <a href="events.html">All Events</a> |
+      <a href="AboutUs.html">About</a> |
+      <a href="ContactUs.html">Contact</a> |
+      <a href="login.html">Logout</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+
+    <h2>Contact Us</h2>
+    <p>Question, idea, or problem with an event? Send us a message.</p>
+
+    
+    
+   
+      <legend>Send a Message</legend>
+      <form action="contact.php" method="post">
+
+        <label for="name"><b>Your Name:</b></label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email"><b>Email:</b></label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="subject"><b>Subject:</b></label><br>
+        <select id="subject" name="subject">
+          <option value="question">General question</option>
+          <option value="event">Problem with an event</option>
+          <option value="organizer">I want to become an organizer</option>
+          <option value="feedback">Feedback or idea</option>
+        </select><br><br>
+
+        <label for="message"><b>Message:</b></label><br>
+        <textarea id="message" name="message" rows="6" cols="40" required></textarea><br><br>
+
+        <button type="submit">Send</button>
+        <button type="reset">Clear</button>
+      </form>
+   
+
+    <br>
+
+  
+    
+      <legend>Find Us</legend>
+      <p><b>Email:</b> support@campuspulse.edu</p>
+      <p><b>Phone:</b> 0101212876</p>
+    
+
+  </main>
+
+  <hr>
+  <footer>
+    <p><em>Explore. Participate. Connect.</em></p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CampusPulse - Student Profile</title>
+</head>
+<body>
+
+  <header>
+    <h1>CampusPulse</h1>
+    <p><em>Your Campus, Your Events!</em></p>
+    <p><a href="StudentDashboard.html">&laquo; Back to Student Dashboard</a></p>
+    <hr>
+  </header>
+
+  
+
+    <h2>My Profile</h2>
+    <p>Keep your details up to date so organizers can reach you.</p>
+
+    <table border="1" cellpadding="15" cellspacing="0">
+      <tr>
+        <td>
+          <h3>My Details</h3>
+          <form action="StudentProfile.html" method="post">
+
+            <label for="student_id"><b>Student ID:</b></label><br>
+            <input type="text" id="student_id" name="student_id" value="20231001" readonly><br><br>
+
+            <label for="full_name"><b>Full Name:</b></label><br>
+            <input type="text" id="full_name" name="full_name" value="Ahmed Hassan" required><br><br>
+
+            <label for="phone"><b>Phone Number:</b></label><br>
+            <input type="text" id="phone" name="phone" value="01000000000" required><br><br>
+
+            <label for="email"><b>Email:</b></label><br>
+            <input type="email" id="email" name="email" value="ahmed@student.edu" required><br><br>
+
+            <button type="submit">Save Changes</button>
+          </form>
+        </td>
+      </tr>
+    </table>
+
+    <br>
+
+    <table border="1" cellpadding="15" cellspacing="0">
+      <tr>
+        <td>
+          <h3>Change Password</h3>
+          <form action="StudentProfile.html" method="post">
+
+            <label for="old_password"><b>Current Password:</b></label><br>
+            <input type="password" id="old_password" name="old_password" required><br><br>
+
+            <label for="new_password"><b>New Password:</b></label><br>
+            <input type="password" id="new_password" name="new_password" required><br><br>
+
+            <label for="confirm_password"><b>Confirm New Password:</b></label><br>
+            <input type="password" id="confirm_password" name="confirm_password" required><br><br>
+
+            <button type="submit">Update Password</button>
+          </form>
+        </td>
+      </tr>
+    </table>
+
+    <br>
+
+    <p><em>Your Student ID cannot be changed.</em></p>
+
+  
+
+  <hr>
+  <footer>
+    <p><em>Explore. Participate. Connect.</em></p>
+  </footer>
+
+</body>
+</html>

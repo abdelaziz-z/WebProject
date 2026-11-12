@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CampusPulse - Create Event</title>
+</head>
+<body>
+
+  <header>
+    <h1>CampusPulse</h1>
+    <p><em>Your Campus, Your Events!</em></p>
+    <p><a href="OrganizerDashboard.html"> Back to Organizer Dashboard</a></p>
+    <hr>
+  </header>
+
+  
+
+    <h2>Create a New Event</h2>
+    <p>Fill in the details and send it for approval. Students will see it once an administrator approves it.</p>
+
+    <table border="1" cellpadding="15" cellspacing="0">
+      <tr>
+        <td>
+          <form action="CreateEvent.html" method="post">
+
+            <label for="title"><b>Event Title:</b></label><br>
+            <input type="text" id="title" name="title" size="40" required><br><br>
+
+            <label for="category"><b>Category:</b></label><br>
+            <select id="category" name="category" required>
+              <option value="">Choose a category</option>
+              <option value="workshop">Workshop</option>
+              <option value="seminar">Seminar</option>
+              <option value="competition">Competition</option>
+              <option value="social">Social Event</option>
+              <option value="sports">Sports</option>
+            </select><br><br>
+
+            <label for="date"><b>Date:</b></label><br>
+            <input type="date" id="date" name="date" required><br><br>
+
+            <label for="time"><b>Time:</b></label><br>
+            <input type="time" id="time" name="time" required><br><br>
+
+            <label for="place"><b>Place:</b></label><br>
+            <input type="text" id="place" name="place" size="40" required><br><br>
+
+            <label for="seats"><b>Number of Seats:</b></label><br>
+            <input type="number" id="seats" name="seats" min="1" required><br><br>
+
+            <label for="description"><b>Description:</b></label><br>
+            <textarea id="description" name="description" rows="6" cols="40" required></textarea><br><br>
+
+            <button type="submit">Send for Approval</button>
+            <button type="reset">Clear</button>
+          </form>
+        </td>
+      </tr>
+    </table>
+
+    <br>
+
+    <p><em>Tip: a clear title and a short description get more students to register.</em></p>
+
+
+  <hr>
+  <footer>
+    <p><em>Explore. Participate. Connect.</em></p>
+  </footer>
+
+</body>
+</html>
