@@ -15,7 +15,7 @@
     <div class="container">
       <h1 class="display-5 fw-bold">CampusPulse</h1>
       <p class="lead fst-italic">Your Campus, Your Events!</p>
-      <a href="AdminDashboard.html" class="btn btn-outline-light btn-sm">&laquo; Back to Admin Dashboard</a>
+      <a href="Admindashboard.php" class="btn btn-outline-light btn-sm">&laquo; Back to Admin Dashboard</a>
     </div>
   </header>
 

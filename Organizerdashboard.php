@@ -13,14 +13,14 @@
 
   <nav class="navbar navbar-expand navbar-dark bg-dark">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="OrganizerDashboard.html">CampusPulse</a>
+      <a class="navbar-brand fw-bold" href="Organizerdashboard.php">CampusPulse</a>
       <ul class="navbar-nav ms-auto flex-wrap">
-        <li class="nav-item"><a class="nav-link active" href="OrganizerDashboard.html">Dashboard</a></li>
-        <li class="nav-item"><a class="nav-link" href="CreateEvent.html">Create Event</a></li>
-        <li class="nav-item"><a class="nav-link" href="ManageEvents.html">Manage Events</a></li>
-        <li class="nav-item"><a class="nav-link" href="RegistrationsAttendance.html">Registrations &amp; Attendance</a>
+        <li class="nav-item"><a class="nav-link active" href="Organizerdashboard.php">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="CreateEvent.php">Create Event</a></li>
+        <li class="nav-item"><a class="nav-link" href="ManageEvents.php">Manage Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="RegistrationsAttendance.php">Registrations &amp; Attendance</a>
         </li>
-        <li class="nav-item"><a class="nav-link" href="OrganizerLogin.html">Logout</a></li>
+        <li class="nav-item"><a class="nav-link" href="OrganizerLogin.php">Logout</a></li>
       </ul>
     </div>
   </nav>
@@ -65,13 +65,13 @@
     <h2 class="mb-3">What do you want to do?</h2>
     <div class="row g-3 mb-5">
       <div class="col-md-4">
-        <a href="CreateEvent.html" class="btn btn-primary btn-lg w-100">Create a new event</a>
+        <a href="CreateEvent.php" class="btn btn-primary btn-lg w-100">Create a new event</a>
       </div>
       <div class="col-md-4">
-        <a href="ManageEvents.html" class="btn btn-outline-primary btn-lg w-100">Edit or delete my events</a>
+        <a href="ManageEvents.php" class="btn btn-outline-primary btn-lg w-100">Edit or delete my events</a>
       </div>
       <div class="col-md-4">
-        <a href="RegistrationsAttendance.html" class="btn btn-outline-primary btn-lg w-100">Check who registered</a>
+        <a href="RegistrationsAttendance.php" class="btn btn-outline-primary btn-lg w-100">Check who registered</a>
       </div>
     </div>
 

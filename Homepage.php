@@ -13,16 +13,16 @@
 
   <nav class="navbar navbar-expand navbar-dark bg-dark">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="Homepage.html">CampusPulse</a>
+      <a class="navbar-brand fw-bold" href="Homepage.php">CampusPulse</a>
       <ul class="navbar-nav ms-auto flex-wrap">
-        <li class="nav-item"><a class="nav-link active" href="Homepage.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="events.html">All Events</a></li>
-        <li class="nav-item"><a class="nav-link" href="AboutUs.html">About Us</a></li>
-        <li class="nav-item"><a class="nav-link" href="ContactUs.html">Contact Us</a></li>
-        <li class="nav-item"><a class="nav-link" href="StudentDashboard.html">Student Dashboard</a></li>
-        <li class="nav-item"><a class="nav-link" href="OrganizorLogin.html">Organizer Login</a></li>
-        <li class="nav-item"><a class="nav-link" href="Admindashboard.html">Admin Dashboard</a></li>
-        <li class="nav-item"><a class="nav-link" href="login.html">Logout</a></li>
+        <li class="nav-item"><a class="nav-link active" href="Homepage.php">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.php">All Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="AboutUs.php">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="ContactUs.php">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="StudentDashboard.php">Student Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="OrganizorLogin.php">Organizer Login</a></li>
+        <li class="nav-item"><a class="nav-link" href="Admindashboard.php">Admin Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.php">Logout</a></li>
       </ul>
     </div>
   </nav>
@@ -34,7 +34,7 @@
       <h2 class="h4">Hey there</h2>
       <p>Bored this week? Not anymore. Here's what's happening on campus.</p>
 
-      <form action="events.html" method="get" class="row justify-content-center">
+      <form action="events.php" method="get" class="row justify-content-center">
         <div class="col-md-6">
           <div class="input-group">
             <input type="text" name="keyword" class="form-control" placeholder="Search for an event...">
@@ -70,7 +70,7 @@
             <p class="card-text"><b>Date:</b> Nov 2<br><b>Time:</b> 10:00 AM<br><b>Place:</b> Building B, Lab 204</p>
           </div>
           <div class="card-footer bg-white border-0 pb-3">
-            <a href="event-details.html?id=1" class="btn btn-outline-primary btn-sm">Details</a>
+            <a href="event-details.php?id=1" class="btn btn-outline-primary btn-sm">Details</a>
             <a href="register-event.php?id=1" class="btn btn-primary btn-sm">Register</a>
           </div>
         </div>
@@ -83,7 +83,7 @@
             <p class="card-text"><b>Date:</b> Nov 15<br><b>Time:</b> 1:00 PM<br><b>Place:</b> Conference Hall</p>
           </div>
           <div class="card-footer bg-white border-0 pb-3">
-            <a href="event-details.html?id=3" class="btn btn-outline-primary btn-sm">Details</a>
+            <a href="event-details.php?id=3" class="btn btn-outline-primary btn-sm">Details</a>
             <a href="register-event.php?id=3" class="btn btn-primary btn-sm">Register</a>
           </div>
         </div>
@@ -96,7 +96,7 @@
             <p class="card-text"><b>Date:</b> Nov 20<br><b>Time:</b> 7:00 PM<br><b>Place:</b> Open Theater</p>
           </div>
           <div class="card-footer bg-white border-0 pb-3">
-            <a href="event-details.html?id=4" class="btn btn-outline-primary btn-sm">Details</a>
+            <a href="event-details.php?id=4" class="btn btn-outline-primary btn-sm">Details</a>
             <a href="register-event.php?id=4" class="btn btn-primary btn-sm">Register</a>
           </div>
         </div>
@@ -105,7 +105,7 @@
     </div>
 
     <div class="text-center mt-4">
-      <a href="events.html" class="btn btn-dark">See all events &raquo;</a>
+      <a href="events.php" class="btn btn-dark">See all events &raquo;</a>
     </div>
 
     <h2 class="mt-5 mb-4">What's Your Vibe?</h2>

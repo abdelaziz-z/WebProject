@@ -13,13 +13,13 @@
 
   <nav class="navbar navbar-expand navbar-dark bg-dark">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="Homepage.html">CampusPulse</a>
+      <a class="navbar-brand fw-bold" href="Homepage.php">CampusPulse</a>
       <ul class="navbar-nav ms-auto flex-wrap">
-        <li class="nav-item"><a class="nav-link" href="Homepage.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="events.html">All Events</a></li>
-        <li class="nav-item"><a class="nav-link active" href="AboutUs.html">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="ContactUs.html">Contact</a></li>
-        <li class="nav-item"><a class="nav-link" href="login.html">Logout</a></li>
+        <li class="nav-item"><a class="nav-link" href="Homepage.php">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.php">All Events</a></li>
+        <li class="nav-item"><a class="nav-link active" href="AboutUs.php">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="ContactUs.php">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.php">Logout</a></li>
       </ul>
     </div>
   </nav>
@@ -132,7 +132,7 @@
     </div>
     <p>Built for our Web Programming course using HTML, CSS, JavaScript, PHP and MySQL.</p>
 
-    <a href="ContactUs.html" class="btn btn-primary">Got a question? Contact us</a>
+    <a href="ContactUs.php" class="btn btn-primary">Got a question? Contact us</a>
 
   </main>
 

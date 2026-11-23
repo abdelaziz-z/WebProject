@@ -15,7 +15,7 @@
     <div class="container">
       <h1 class="display-5 fw-bold">CampusPulse</h1>
       <p class="lead fst-italic">Your Campus, Your Events!</p>
-      <a href="AdminDashboard.html" class="btn btn-outline-light btn-sm">&laquo; Back to Admin Dashboard</a>
+      <a href="Admindashboard.php" class="btn btn-outline-light btn-sm">&laquo; Back to Admin Dashboard</a>
     </div>
   </header>
 
@@ -24,7 +24,7 @@
     <h2>Manage Users</h2>
     <p class="text-muted">See everyone on the platform, block accounts and remove users.</p>
 
-    <form action="ManageUsers.html" method="get" class="row g-2 mb-4">
+    <form action="Manageusers.php" method="get" class="row g-2 mb-4">
       <div class="col-md-5">
         <input type="text" name="search" class="form-control" placeholder="Search by name or ID...">
       </div>
@@ -109,7 +109,7 @@
         <div class="card shadow border-0">
           <div class="card-body p-4">
             <h3 class="h4 mb-4">Add an Organizer or Admin</h3>
-            <form action="ManageUsers.html" method="post">
+            <form action="Manageusers.php" method="post">
 
               <div class="mb-3">
                 <label for="full_name" class="form-label fw-bold">Full Name:</label>

@@ -26,7 +26,7 @@
 
             <h2 class="h3 mb-4">Organizer Login</h2>
 
-            <form action="OrganizerDashboard.html" method="post">
+            <form action="Organizerdashboard.php" method="post">
 
               <div class="mb-3">
                 <label for="organizer_id" class="form-label fw-bold">Organizer ID:</label>
@@ -44,11 +44,11 @@
             <hr class="my-4">
 
             <h3 class="h5">Want to organize events?</h3>
-            <p><a href="ContactUs.html">Contact us to become an organizer</a></p>
+            <p><a href="ContactUs.php">Contact us to become an organizer</a></p>
 
             <hr class="my-4">
 
-            <a href="login.html" class="btn btn-outline-secondary w-100">&laquo; Back to student login</a>
+            <a href="login.php" class="btn btn-outline-secondary w-100">&laquo; Back to student login</a>
 
           </div>
         </div>

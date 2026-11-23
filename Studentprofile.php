@@ -15,7 +15,7 @@
     <div class="container">
       <h1 class="display-5 fw-bold">CampusPulse</h1>
       <p class="lead fst-italic">Your Campus, Your Events!</p>
-      <a href="StudentDashboard.html" class="btn btn-outline-light btn-sm">&laquo; Back to Student Dashboard</a>
+      <a href="StudentDashboard.php" class="btn btn-outline-light btn-sm">&laquo; Back to Student Dashboard</a>
     </div>
   </header>
 
@@ -29,7 +29,7 @@
         <div class="card shadow border-0 mb-4">
           <div class="card-body p-4">
             <h3 class="h4 mb-4">My Details</h3>
-            <form action="StudentProfile.html" method="post">
+            <form action="StudentProfile.php" method="post">
 
               <div class="mb-3">
                 <label for="student_id" class="form-label fw-bold">Student ID:</label>
@@ -59,7 +59,7 @@
         <div class="card shadow border-0 mb-4">
           <div class="card-body p-4">
             <h3 class="h4 mb-4">Change Password</h3>
-            <form action="StudentProfile.html" method="post">
+            <form action="StudentProfile.php" method="post">
 
               <div class="mb-3">
                 <label for="old_password" class="form-label fw-bold">Current Password:</label>
