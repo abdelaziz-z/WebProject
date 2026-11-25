@@ -85,8 +85,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
                         <h3 class="h5">New Student? Sign Up!</h3>
                         <a href="signup.php" class="btn btn-outline-primary w-100 mt-2">Sign up</a>
+<<<<<<< HEAD
                         <a  class = "btn btn-outline-primary w-100 mt-2" href="OrganizorLogin.php">OrganizorLogin</a>
                         
+=======
+>>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
 
                     </div>
                 </div>

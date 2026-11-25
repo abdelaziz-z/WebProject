@@ -60,11 +60,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <h2 class="h3 mb-4">Organizer Login</h2>
 
+<<<<<<< HEAD
             <?php if ($error): ?>
               <div class="alert alert-danger"><?= htmlspecialchars($error) ?></div>
             <?php endif; ?>
 
             <form action="OrganizorLogin.php" method="post">
+=======
+            <form action="Organizerdashboard.php" method="post">
+>>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
 
               <div class="mb-3">
                 <label for="organizer_id" class="form-label fw-bold">Organizer ID:</label>

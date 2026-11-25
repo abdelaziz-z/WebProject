@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <?php
 require 'auth.php';
 require_role(['organizer']);
@@ -68,6 +69,8 @@ $events = $stmt->fetchAll();
 $badge = ['approved' => 'success', 'pending' => 'warning', 'rejected' => 'danger'];
 $label = ['approved' => 'Approved', 'pending' => 'Waiting for approval', 'rejected' => 'Rejected'];
 ?>
+=======
+>>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
 <!DOCTYPE html>
 <html lang="en">
 
@@ -94,9 +97,12 @@ $label = ['approved' => 'Approved', 'pending' => 'Waiting for approval', 'reject
     <h2>Manage Events</h2>
     <p class="text-muted">Spot a mistake? Change it right in the table and press Save.</p>
 
+<<<<<<< HEAD
     <?php if ($err): ?><div class="alert alert-danger"><?= htmlspecialchars($err) ?></div><?php endif; ?>
     <?php if ($msg): ?><div class="alert alert-success"><?= htmlspecialchars($msg) ?></div><?php endif; ?>
 
+=======
+>>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
     <div class="table-responsive">
       <table class="table table-bordered align-middle bg-white">
         <thead class="table-dark">
@@ -106,12 +112,16 @@ $label = ['approved' => 'Approved', 'pending' => 'Waiting for approval', 'reject
             <th>Time</th>
             <th>Place</th>
             <th>Seats</th>
+<<<<<<< HEAD
             <th>Registered</th>
+=======
+>>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
             <th>Status</th>
             <th>Actions</th>
           </tr>
         </thead>
         <tbody>
+<<<<<<< HEAD
           <?php if (!$events): ?>
             <tr><td colspan="8" class="text-center text-muted">You have no events yet.</td></tr>
           <?php endif; ?>
@@ -136,6 +146,56 @@ $label = ['approved' => 'Approved', 'pending' => 'Waiting for approval', 'reject
             </td>
           </tr>
           <?php endforeach; ?>
+=======
+          <tr>
+            <td><input type="text" value="Web Development Workshop" class="form-control form-control-sm"></td>
+            <td><input type="date" value="2026-11-02" class="form-control form-control-sm"></td>
+            <td><input type="time" value="10:00" class="form-control form-control-sm"></td>
+            <td><input type="text" value="Building B, Lab 204" class="form-control form-control-sm"></td>
+            <td><input type="number" value="40" min="1" class="form-control form-control-sm"></td>
+            <td><span class="badge text-bg-success">Approved</span></td>
+            <td>
+              <button type="button" class="btn btn-success btn-sm">Save</button>
+              <button type="button" class="btn btn-danger btn-sm">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td><input type="text" value="Meta Hacker" class="form-control form-control-sm"></td>
+            <td><input type="date" value="2026-11-08" class="form-control form-control-sm"></td>
+            <td><input type="time" value="09:00" class="form-control form-control-sm"></td>
+            <td><input type="text" value="Business Cafeteria" class="form-control form-control-sm"></td>
+            <td><input type="number" value="100" min="1" class="form-control form-control-sm"></td>
+            <td><span class="badge text-bg-success">Approved</span></td>
+            <td>
+              <button type="button" class="btn btn-success btn-sm">Save</button>
+              <button type="button" class="btn btn-danger btn-sm">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td><input type="text" value="Career Day Seminar" class="form-control form-control-sm"></td>
+            <td><input type="date" value="2026-11-15" class="form-control form-control-sm"></td>
+            <td><input type="time" value="13:00" class="form-control form-control-sm"></td>
+            <td><input type="text" value="Conference Hall" class="form-control form-control-sm"></td>
+            <td><input type="number" value="200" min="1" class="form-control form-control-sm"></td>
+            <td><span class="badge text-bg-success">Approved</span></td>
+            <td>
+              <button type="button" class="btn btn-success btn-sm">Save</button>
+              <button type="button" class="btn btn-danger btn-sm">Delete</button>
+            </td>
+          </tr>
+          <tr>
+            <td><input type="text" value="Photography Basics Workshop" class="form-control form-control-sm"></td>
+            <td><input type="date" value="2026-12-01" class="form-control form-control-sm"></td>
+            <td><input type="time" value="11:00" class="form-control form-control-sm"></td>
+            <td><input type="text" value="Art Building, Room 12" class="form-control form-control-sm"></td>
+            <td><input type="number" value="25" min="1" class="form-control form-control-sm"></td>
+            <td><span class="badge text-bg-warning">Waiting for approval</span></td>
+            <td>
+              <button type="button" class="btn btn-success btn-sm">Save</button>
+              <button type="button" class="btn btn-danger btn-sm">Delete</button>
+            </td>
+          </tr>
+>>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
         </tbody>
       </table>
     </div>
