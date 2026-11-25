@@ -1,3 +1,39 @@
+<?php
+echo "VERSION 2 - method: " . $_SERVER['REQUEST_METHOD'];
+session_start();
+require 'db.php';
+
+$error = "";
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $id = trim($_POST['student_id'] ?? '');
+    $password = $_POST['password'] ?? '';
+
+    $stmt = $pdo->prepare("SELECT * FROM users WHERE user_id = ?");
+    $stmt->execute([$id]);
+    $user = $stmt->fetch();
+
+    if (!$user || !password_verify($password, $user['password'])) {
+        $error = "Wrong ID or password.";
+    } elseif ($user['status'] === 'blocked') {
+        $error = "This account is blocked. Contact the administrator.";
+    } else {
+        session_regenerate_id(true);
+        $_SESSION['user_id'] = $user['user_id'];
+        $_SESSION['full_name'] = $user['full_name'];
+        $_SESSION['role'] = $user['role'];
+
+        if ($user['role'] === 'admin') {
+            header("Location: Admindashboard.php");
+        } elseif ($user['role'] === 'organizer') {
+            header("Location: Organizerdashboard.php");
+        } else {
+            header("Location: StudentDashboard.php");
+        }
+        exit;
+    }
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -24,8 +60,14 @@
                     <div class="card-body p-4">
 
                         <h2 class="h3 mb-4">Student Login</h2>
+                        <?php if ($error): ?>
+                    <div class="alert alert-danger"><?= htmlspecialchars($error) ?></div>
+                        <?php endif; ?>
+                     <?php if (isset($_GET['registered'])): ?>
+                      <div class="alert alert-success">Account created. You can log in now.</div>
+                     <?php endif; ?>
 
-                        <form>
+                         <form action="login.php" method="post">
                             <div class="mb-3">
                                 <label for="student_id" class="form-label fw-bold">Student ID:</label>
                                 <input type="text" class="form-control" id="student_id" name="student_id" required>
@@ -42,7 +84,9 @@
                         <hr class="my-4">
 
                         <h3 class="h5">New Student? Sign Up!</h3>
-                        <a href="signup.html" class="btn btn-outline-primary w-100 mt-2">Sign up</a>
+                        <a href="signup.php" class="btn btn-outline-primary w-100 mt-2">Sign up</a>
+                        <a  class = "btn btn-outline-primary w-100 mt-2" href="OrganizorLogin.php">OrganizorLogin</a>
+                        
 
                     </div>
                 </div>

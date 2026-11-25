@@ -15,7 +15,7 @@
     <div class="container">
       <h1 class="display-5 fw-bold">CampusPulse</h1>
       <p class="lead fst-italic">Your Campus, Your Events!</p>
-      <a href="OrganizerDashboard.html" class="btn btn-outline-light btn-sm">Back to Organizer Dashboard</a>
+      <a href="OrganizerDashboard.php" class="btn btn-outline-light btn-sm">Back to Organizer Dashboard</a>
     </div>
   </header>
 
@@ -30,7 +30,7 @@
 
         <div class="card shadow border-0">
           <div class="card-body p-4">
-            <form action="CreateEvent.html" method="post">
+            <form action="CreateEvent.php" method="post">
 
               <div class="mb-3">
                 <label for="title" class="form-label fw-bold">Event Title:</label>

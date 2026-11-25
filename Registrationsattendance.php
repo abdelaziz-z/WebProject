@@ -15,7 +15,7 @@
     <div class="container">
       <h1 class="display-5 fw-bold">CampusPulse</h1>
       <p class="lead fst-italic">Your Campus, Your Events!</p>
-      <a href="OrganizerDashboard.html" class="btn btn-outline-light btn-sm">Back to Organizer Dashboard</a>
+      <a href="OrganizerDashboard.php" class="btn btn-outline-light btn-sm">Back to Organizer Dashboard</a>
     </div>
   </header>
 
@@ -26,7 +26,7 @@
 
     <div class="card shadow-sm mb-4">
       <div class="card-body">
-        <form action="RegistrationsAttendance.html" method="get" class="row g-2 align-items-end">
+        <form action="RegistrationsAttendance.php" method="get" class="row g-2 align-items-end">
           <div class="col-md-6">
             <label for="event" class="form-label fw-bold">Choose an event:</label>
             <select id="event" name="event" class="form-select">
@@ -71,7 +71,7 @@
     </div>
 
     <h3 class="mb-3">Students Registered</h3>
-    <form action="RegistrationsAttendance.html" method="post">
+    <form action="RegistrationsAttendance.php" method="post">
       <div class="table-responsive">
         <table class="table table-bordered table-striped align-middle bg-white">
           <thead class="table-dark">

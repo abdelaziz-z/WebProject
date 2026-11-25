@@ -1,3 +1,40 @@
+<?php
+session_start();
+require 'db.php';
+
+$error = "";
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $id = trim($_POST['student_id'] ?? '');
+    $name = trim($_POST['full_name'] ?? '');
+    $phone = trim($_POST['phone'] ?? '');
+    $email = trim($_POST['email'] ?? '');
+    $password = $_POST['password'] ?? '';
+
+    if ($id === '' || $name === '' || $phone === '' || $email === '') {
+        $error = "Please fill in every field.";
+    } elseif (strlen($id) > 20) {
+        $error = "Student ID is too long (20 characters max).";
+    } elseif (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+        $error = "That email doesn't look valid.";
+    } elseif (strlen($password) < 6) {
+        $error = "Password must be at least 6 characters.";
+    } else {
+        $check = $pdo->prepare("SELECT 1 FROM users WHERE user_id = ? OR email = ?");
+        $check->execute([$id, $email]);
+
+        if ($check->fetch()) {
+            $error = "That Student ID or email is already registered.";
+        } else {
+            $stmt = $pdo->prepare("INSERT INTO users (user_id, full_name, phone, email, password, role)
+                                   VALUES (?, ?, ?, ?, ?, 'student')");
+            $stmt->execute([$id, $name, $phone, $email, password_hash($password, PASSWORD_DEFAULT)]);
+            header("Location: login.php?registered=1");
+            exit;
+        }
+    }
+}
+?>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -24,8 +61,11 @@
                     <div class="card-body p-4">
 
                         <h2 class="h3 mb-4">New Student? Sign Up!</h2>
+                        <?php if ($error): ?>
+    <div class="alert alert-danger"><?= htmlspecialchars($error) ?></div>
+<?php endif; ?>
 
-                        <form>
+                        <form action="signup.php" method="post">
                             <div class="mb-3">
                                 <label for="student_id" class="form-label fw-bold">Student ID:</label>
                                 <input type="text" class="form-control" id="student_id" name="student_id" required>

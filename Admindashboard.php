@@ -62,13 +62,13 @@
     <h3 class="mb-3">What do you want to do?</h3>
     <div class="row g-3">
       <div class="col-md-4">
-        <a href="ApproveEvents.html" class="btn btn-primary btn-lg w-100">Approve Events</a>
+        <a href="ApproveEvents.php" class="btn btn-primary btn-lg w-100">Approve Events</a>
       </div>
       <div class="col-md-4">
-        <a href="ManageUsers.html" class="btn btn-outline-primary btn-lg w-100">Manage Users</a>
+        <a href="ManageUsers.php" class="btn btn-outline-primary btn-lg w-100">Manage Users</a>
       </div>
       <div class="col-md-4">
-        <a href="Reports.html" class="btn btn-outline-primary btn-lg w-100">Reports</a>
+        <a href="Reports.php" class="btn btn-outline-primary btn-lg w-100">Reports</a>
       </div>
     </div>
 

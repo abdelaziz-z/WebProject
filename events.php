@@ -13,13 +13,13 @@
 
   <nav class="navbar navbar-expand navbar-dark bg-dark">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="Homepage.html">CampusPulse</a>
+      <a class="navbar-brand fw-bold" href="Homepage.php">CampusPulse</a>
       <ul class="navbar-nav ms-auto flex-wrap">
-        <li class="nav-item"><a class="nav-link" href="Homepage.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link active" href="events.html">All Events</a></li>
-        <li class="nav-item"><a class="nav-link" href="AboutUs.html">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="ContactUs.html">Contact</a></li>
-        <li class="nav-item"><a class="nav-link" href="login.html">Logout</a></li>
+        <li class="nav-item"><a class="nav-link" href="Homepage.php">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="events.php">All Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="AboutUs.php">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="ContactUs.php">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.php">Logout</a></li>
       </ul>
     </div>
   </nav>
@@ -38,7 +38,7 @@
 
     <div class="card shadow-sm mb-5">
       <div class="card-body">
-        <form action="events.html" method="get" class="row g-3 align-items-end">
+        <form action="events.php" method="get" class="row g-3 align-items-end">
 
           <div class="col-md-4">
             <label for="category" class="form-label fw-bold">Category:</label>
@@ -81,7 +81,7 @@
             <p class="mb-0"><b>Organizer:</b> Computer Science Club</p>
           </div>
           <div class="card-footer bg-white border-0 pb-3">
-            <a href="event-details.html?id=1" class="btn btn-outline-primary btn-sm">Details</a>
+            <a href="event-details.php?id=1" class="btn btn-outline-primary btn-sm">Details</a>
             <a href="register-event.php?id=1" class="btn btn-primary btn-sm">Register</a>
           </div>
         </div>
@@ -98,7 +98,7 @@
             <p class="mb-0"><b>Organizer:</b> SLOPE CLUB</p>
           </div>
           <div class="card-footer bg-white border-0 pb-3">
-            <a href="event-details.html?id=2" class="btn btn-outline-primary btn-sm">Details</a>
+            <a href="event-details.php?id=2" class="btn btn-outline-primary btn-sm">Details</a>
             <a href="register-event.php?id=2" class="btn btn-primary btn-sm">Register</a>
           </div>
         </div>
@@ -115,7 +115,7 @@
             <p class="mb-0"><b>Organizer:</b> AAST Student Affairs Office</p>
           </div>
           <div class="card-footer bg-white border-0 pb-3">
-            <a href="event-details.html?id=3" class="btn btn-outline-primary btn-sm">Details</a>
+            <a href="event-details.php?id=3" class="btn btn-outline-primary btn-sm">Details</a>
             <a href="register-event.php?id=3" class="btn btn-primary btn-sm">Register</a>
           </div>
         </div>
@@ -132,7 +132,7 @@
             <p class="mb-0"><b>Organizer:</b> Student Union</p>
           </div>
           <div class="card-footer bg-white border-0 pb-3">
-            <a href="event-details.html?id=4" class="btn btn-outline-primary btn-sm">Details</a>
+            <a href="event-details.php?id=4" class="btn btn-outline-primary btn-sm">Details</a>
             <a href="register-event.php?id=4" class="btn btn-primary btn-sm">Register</a>
           </div>
         </div>
@@ -149,7 +149,7 @@
             <p class="mb-0"><b>Organizer:</b> Sports Committee</p>
           </div>
           <div class="card-footer bg-white border-0 pb-3">
-            <a href="event-details.html?id=5" class="btn btn-outline-primary btn-sm">Details</a>
+            <a href="event-details.php?id=5" class="btn btn-outline-primary btn-sm">Details</a>
             <a href="register-event.php?id=5" class="btn btn-primary btn-sm">Register</a>
           </div>
         </div>
@@ -166,7 +166,7 @@
             <p class="mb-0"><b>Organizer:</b> Art Society</p>
           </div>
           <div class="card-footer bg-white border-0 pb-3">
-            <a href="EventDetails.html" class="btn btn-outline-primary btn-sm">Details</a>
+            <a href="EventDetails.php" class="btn btn-outline-primary btn-sm">Details</a>
             <a href="register-event.php?id=6" class="btn btn-primary btn-sm">Register</a>
           </div>
         </div>

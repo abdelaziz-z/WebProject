@@ -13,13 +13,13 @@
 
   <nav class="navbar navbar-expand navbar-dark bg-dark">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="Homepage.html">CampusPulse</a>
+      <a class="navbar-brand fw-bold" href="Homepage.php">CampusPulse</a>
       <ul class="navbar-nav ms-auto flex-wrap">
-        <li class="nav-item"><a class="nav-link" href="Homepage.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="events.html">All Events</a></li>
-        <li class="nav-item"><a class="nav-link" href="MyRegistrations.html">My Registrations</a></li>
-        <li class="nav-item"><a class="nav-link" href="StudentProfile.html">My Profile</a></li>
-        <li class="nav-item"><a class="nav-link" href="login.html">Logout</a></li>
+        <li class="nav-item"><a class="nav-link" href="Homepage.php">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="events.php">All Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="MyRegistrations.php">My Registrations</a></li>
+        <li class="nav-item"><a class="nav-link" href="StudentProfile.php">My Profile</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.php">Logout</a></li>
       </ul>
     </div>
   </nav>
@@ -80,8 +80,8 @@
         <div class="card shadow-sm h-100">
           <div class="card-header fw-bold">Quick Links</div>
           <ul class="list-group list-group-flush">
-            <li class="list-group-item"><a href="events.html">Find a new event to join</a></li>
-            <li class="list-group-item"><a href="ContactUs.html">Need help? Contact us</a></li>
+            <li class="list-group-item"><a href="events.php">Find a new event to join</a></li>
+            <li class="list-group-item"><a href="ContactUs.php">Need help? Contact us</a></li>
           </ul>
         </div>
       </div>
@@ -95,7 +95,7 @@
           <div class="card-body">
             <h3 class="h5">Meta Hacker</h3>
             <p class="text-muted">Competition, Nov 8</p>
-            <a href="EventDetails.html?id=2" class="btn btn-outline-primary btn-sm">Details</a>
+            <a href="EventDetails.php?id=2" class="btn btn-outline-primary btn-sm">Details</a>
           </div>
         </div>
       </div>
@@ -104,7 +104,7 @@
           <div class="card-body">
             <h3 class="h5">Campus Movie Night</h3>
             <p class="text-muted">Social Event, Nov 20</p>
-            <a href="EventDetails.html?id=4" class="btn btn-outline-primary btn-sm">Details</a>
+            <a href="EventDetails.php?id=4" class="btn btn-outline-primary btn-sm">Details</a>
           </div>
         </div>
       </div>
