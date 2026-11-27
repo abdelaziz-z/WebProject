@@ -1,5 +1,5 @@
 <?php
-// seed.php - run ONCE, then delete this file
+
 require 'db.php';
 
 if ($pdo->query("SELECT COUNT(*) FROM users")->fetchColumn() > 0) {
@@ -8,7 +8,7 @@ if ($pdo->query("SELECT COUNT(*) FROM users")->fetchColumn() > 0) {
 
 $pw = password_hash('Pass1234', PASSWORD_DEFAULT);
 
-// user_id, full_name, phone, email, role
+
 $users = [
     ['A001',     'Admin User',          '0100000001', 'admin@campuspulse.edu',  'admin'],
     ['O001',     'Tech Club',           '0100000002', 'techclub@campuspulse.edu', 'organizer'],
@@ -29,7 +29,7 @@ foreach ($users as $u) {
     $stmt->execute([$u[0], $u[1], $u[2], $u[3], $pw, $u[4]]);
 }
 
-// title, category, date, time, place, seats, description, organizer, status
+
 $events = [
     ['Web Development Workshop', 'workshop', '2026-11-28', '10:00', 'Building B, Lab 204', 30,
      'Build your first responsive website from scratch.', 'O001', 'approved'],
@@ -56,7 +56,7 @@ foreach ($events as $e) {
     $ids[] = $pdo->lastInsertId();
 }
 
-// event index (from the list above), student, team_name, status
+
 $regs = [
     [0, 'S2026001', null, 'registered'],
     [0, 'S2026002', null, 'registered'],

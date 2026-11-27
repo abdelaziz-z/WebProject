@@ -5,3 +5,11 @@ body {
 .navbar-brand {
     letter-spacing: 1px;
 }
+
+[data-bs-theme="dark"] .bg-white {
+    background-color: var(--bs-body-bg) !important;
+}
+
+[data-bs-theme="dark"] .card-footer.bg-white {
+    background-color: transparent !important;
+}

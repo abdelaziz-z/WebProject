@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <?php
 require 'auth.php';
 require_role(['student']);
@@ -68,17 +67,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 ?>
-=======
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+  <script src="theme.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CampusPulse - Student Profile</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="style.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet"><script src="theme.js"></script>
 </head>
 
 <body>
@@ -101,7 +99,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <div class="card shadow border-0 mb-4">
           <div class="card-body p-4">
             <h3 class="h4 mb-4">My Details</h3>
-<<<<<<< HEAD
 
             <?php if ($profileErr): ?>
               <div class="alert alert-danger"><?= htmlspecialchars($profileErr) ?></div>
@@ -116,40 +113,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
               <div class="mb-3">
                 <label for="student_id" class="form-label fw-bold">Student ID:</label>
                 <input type="text" id="student_id" name="student_id" value="<?= htmlspecialchars($user['user_id']) ?>" class="form-control" readonly>
-=======
-            <form action="StudentProfile.php" method="post">
-
-              <div class="mb-3">
-                <label for="student_id" class="form-label fw-bold">Student ID:</label>
-                <input type="text" id="student_id" name="student_id" value="20231001" class="form-control" readonly>
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
               </div>
 
               <div class="mb-3">
                 <label for="full_name" class="form-label fw-bold">Full Name:</label>
-<<<<<<< HEAD
                 <input type="text" id="full_name" name="full_name" value="<?= htmlspecialchars($user['full_name']) ?>" class="form-control" required>
-=======
-                <input type="text" id="full_name" name="full_name" value="Ahmed Hassan" class="form-control" required>
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
               </div>
 
               <div class="mb-3">
                 <label for="phone" class="form-label fw-bold">Phone Number:</label>
-<<<<<<< HEAD
                 <input type="text" id="phone" name="phone" value="<?= htmlspecialchars($user['phone']) ?>" class="form-control" required>
-=======
-                <input type="text" id="phone" name="phone" value="01000000000" class="form-control" required>
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
               </div>
 
               <div class="mb-4">
                 <label for="email" class="form-label fw-bold">Email:</label>
-<<<<<<< HEAD
                 <input type="email" id="email" name="email" value="<?= htmlspecialchars($user['email']) ?>" class="form-control" required>
-=======
-                <input type="email" id="email" name="email" value="ahmed@student.edu" class="form-control" required>
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
               </div>
 
               <button type="submit" class="btn btn-primary">Save Changes</button>
@@ -160,7 +138,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <div class="card shadow border-0 mb-4">
           <div class="card-body p-4">
             <h3 class="h4 mb-4">Change Password</h3>
-<<<<<<< HEAD
 
             <?php if ($passErr): ?>
               <div class="alert alert-danger"><?= htmlspecialchars($passErr) ?></div>
@@ -171,9 +148,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <form action="Studentprofile.php" method="post">
               <input type="hidden" name="form_type" value="password">
-=======
-            <form action="StudentProfile.php" method="post">
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
 
               <div class="mb-3">
                 <label for="old_password" class="form-label fw-bold">Current Password:</label>
@@ -182,20 +156,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
               <div class="mb-3">
                 <label for="new_password" class="form-label fw-bold">New Password:</label>
-<<<<<<< HEAD
                 <input type="password" id="new_password" name="new_password" class="form-control" minlength="6" required>
-=======
-                <input type="password" id="new_password" name="new_password" class="form-control" required>
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
               </div>
 
               <div class="mb-4">
                 <label for="confirm_password" class="form-label fw-bold">Confirm New Password:</label>
-<<<<<<< HEAD
                 <input type="password" id="confirm_password" name="confirm_password" class="form-control" minlength="6" required>
-=======
-                <input type="password" id="confirm_password" name="confirm_password" class="form-control" required>
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
               </div>
 
               <button type="submit" class="btn btn-primary">Update Password</button>

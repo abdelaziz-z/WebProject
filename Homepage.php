@@ -2,11 +2,12 @@
 <html lang="en">
 
 <head>
+  <script src="theme.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CampusPulse - Home</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="style.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet"><script src="theme.js"></script>
 </head>
 
 <body>
@@ -22,7 +23,8 @@
         <li class="nav-item"><a class="nav-link" href="StudentDashboard.php">Student Dashboard</a></li>
         <li class="nav-item"><a class="nav-link" href="OrganizorLogin.php">Organizer Login</a></li>
         <li class="nav-item"><a class="nav-link" href="Admindashboard.php">Admin Dashboard</a></li>
-        <li class="nav-item"><a class="nav-link" href="login.php">Logout</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.php">Logout</a></li><li class="nav-item ms-2"><button type="button" class="btn btn-outline-light btn-sm" data-theme-toggle></button></li>
+      <li class="nav-item"><a class="nav-link" href="Feedback.php">Feedback</a></li>
       </ul>
     </div>
   </nav>
@@ -34,16 +36,23 @@
       <h2 class="h4">Hey there</h2>
       <p>Bored this week? Not anymore. Here's what's happening on campus.</p>
 
-      <form action="events.php" method="get" class="row justify-content-center">
+      <form id="searchForm" action="events.php" method="get" class="row justify-content-center">
         <div class="col-md-6">
           <div class="input-group">
-            <input type="text" name="keyword" class="form-control" placeholder="Search for an event...">
+            <input type="text" id="keyword" name="keyword" class="form-control" placeholder="Search for an event...">
             <button type="submit" class="btn btn-warning">Search</button>
           </div>
         </div>
       </form>
     </div>
   </header>
+
+  <!-- Search results (hidden until the user searches) -->
+  <section id="results" class="container mt-4 d-none">
+    <h2 class="h4 mb-3" id="resultsTitle"></h2>
+    <div class="row g-3" id="resultsList"></div>
+    <hr class="my-4">
+  </section>
 
   <main class="container my-5">
 
@@ -145,6 +154,100 @@
   <footer class="bg-dark text-white text-center py-3">
     <p class="mb-0"><em>Explore. Participate. Connect.</em></p>
   </footer>
+
+  <script>
+    const form = document.getElementById('searchForm');
+    const input = document.getElementById('keyword');
+    const box = document.getElementById('results');
+    const title = document.getElementById('resultsTitle');
+    const list = document.getElementById('resultsList');
+    let timer;
+
+    function el(tag, cls, text) {
+      const e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (text !== undefined) e.textContent = text;   // textContent = safe from HTML injection
+      return e;
+    }
+
+    function fmtDate(d) {
+      return new Date(d + 'T00:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+    }
+
+    function fmtTime(t) {
+      const [h, m] = t.split(':');
+      const hour = parseInt(h, 10);
+      return (hour % 12 || 12) + ':' + m + ' ' + (hour >= 12 ? 'PM' : 'AM');
+    }
+
+    function render(events, keyword) {
+      list.innerHTML = '';
+      box.classList.remove('d-none');
+      title.textContent = events.length
+        ? events.length + ' event(s) found for "' + keyword + '"'
+        : 'No events found for "' + keyword + '".';
+
+      events.forEach(ev => {
+        const left = ev.seats - ev.taken;
+        const col = el('div', 'col-md-4');
+        const card = el('div', 'card h-100 shadow-sm');
+        const body = el('div', 'card-body');
+
+        body.appendChild(el('h3', 'h5 card-title', ev.title));
+        body.appendChild(el('span', 'badge text-bg-secondary mb-2', ev.category));
+        body.appendChild(el('p', 'card-text mb-0', 'Date: ' + fmtDate(ev.event_date)));
+        body.appendChild(el('p', 'card-text mb-0', 'Time: ' + fmtTime(ev.event_time)));
+        body.appendChild(el('p', 'card-text mb-0', 'Place: ' + ev.place));
+        body.appendChild(el('p', 'card-text text-muted', left > 0 ? left + ' seats left' : 'Full'));
+
+        const foot = el('div', 'card-footer bg-white border-0 pb-3');
+        const det = el('a', 'btn btn-outline-primary btn-sm me-1', 'Details');
+        det.href = 'event-details.php?id=' + encodeURIComponent(ev.event_id);
+        foot.appendChild(det);
+
+        if (left > 0) {
+          const reg = el('a', 'btn btn-primary btn-sm', 'Register');
+          reg.href = 'register-event.php?id=' + encodeURIComponent(ev.event_id);
+          foot.appendChild(reg);
+        }
+
+        card.appendChild(body);
+        card.appendChild(foot);
+        col.appendChild(card);
+        list.appendChild(col);
+      });
+    }
+
+    async function doSearch() {
+      const keyword = input.value.trim();
+      if (keyword === '') {            // empty box: hide results
+        box.classList.add('d-none');
+        return;
+      }
+      try {
+        const res = await fetch('search.php?keyword=' + encodeURIComponent(keyword));
+        if (!res.ok) throw new Error('Server error');
+        render(await res.json(), keyword);
+      } catch (err) {
+        box.classList.remove('d-none');
+        list.innerHTML = '';
+        title.textContent = 'Search is not available right now. Please try again.';
+      }
+    }
+
+    // press the Search button or Enter
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      clearTimeout(timer);
+      doSearch();
+    });
+
+    // live search while typing (waits 300 ms after the last key)
+    input.addEventListener('input', function () {
+      clearTimeout(timer);
+      timer = setTimeout(doSearch, 300);
+    });
+  </script>
 
 </body>
 

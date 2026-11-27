@@ -1,8 +1,7 @@
 <?php
 session_start();
 
-// stop the browser from showing a protected page from cache after logout
-header("Cache-Control: no-store, no-cache, must-revalidate");
+
 header("Pragma: no-cache");
 
 function require_role(array $roles) {

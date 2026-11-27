@@ -1,9 +1,9 @@
 <?php
-// db.php - include this in any page that needs the database
+
 $host = "localhost";
-$dbname = "campuspulse";   // change to your database name
-$user = "root";            // XAMPP default
-$pass = "";                // XAMPP default is empty
+$dbname = "campuspulse";  
+$user = "root";           
+$pass = "";               
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8mb4", $user, $pass);

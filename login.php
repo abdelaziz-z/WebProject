@@ -38,11 +38,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <html lang="en">
 
 <head>
+    <script src="theme.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>CampusPulse</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="style.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet"><script src="theme.js"></script>
 </head>
 
 <body>
@@ -85,11 +86,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
                         <h3 class="h5">New Student? Sign Up!</h3>
                         <a href="signup.php" class="btn btn-outline-primary w-100 mt-2">Sign up</a>
-<<<<<<< HEAD
                         <a  class = "btn btn-outline-primary w-100 mt-2" href="OrganizorLogin.php">OrganizorLogin</a>
                         
-=======
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
 
                     </div>
                 </div>

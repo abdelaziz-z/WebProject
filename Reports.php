@@ -2,11 +2,12 @@
 <html lang="en">
 
 <head>
+  <script src="theme.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CampusPulse - Reports</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="style.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet"><script src="theme.js"></script>
 </head>
 
 <body>
@@ -15,11 +16,7 @@
     <div class="container">
       <h1 class="display-5 fw-bold">CampusPulse</h1>
       <p class="lead fst-italic">Your Campus, Your Events!</p>
-<<<<<<< HEAD
       <a href="AdminDashboard.php" class="btn btn-outline-light btn-sm">&laquo; Back to Admin Dashboard</a>
-=======
-      <a href="Admindashboard.php" class="btn btn-outline-light btn-sm">&laquo; Back to Admin Dashboard</a>
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
     </div>
   </header>
 

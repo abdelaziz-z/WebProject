@@ -2,35 +2,26 @@
 <html lang="en">
 
 <head>
+  <script src="theme.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CampusPulse - Organizer Dashboard</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="style.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet"><script src="theme.js"></script>
 </head>
 
 <body>
 
   <nav class="navbar navbar-expand navbar-dark bg-dark">
     <div class="container">
-<<<<<<< HEAD
       <a class="navbar-brand fw-bold" href="OrganizerDashboard.php">CampusPulse</a>
       <ul class="navbar-nav ms-auto flex-wrap">
         <li class="nav-item"><a class="nav-link active" href="OrganizerDashboard.php">Dashboard</a></li>
-=======
-      <a class="navbar-brand fw-bold" href="Organizerdashboard.php">CampusPulse</a>
-      <ul class="navbar-nav ms-auto flex-wrap">
-        <li class="nav-item"><a class="nav-link active" href="Organizerdashboard.php">Dashboard</a></li>
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
         <li class="nav-item"><a class="nav-link" href="CreateEvent.php">Create Event</a></li>
         <li class="nav-item"><a class="nav-link" href="ManageEvents.php">Manage Events</a></li>
         <li class="nav-item"><a class="nav-link" href="RegistrationsAttendance.php">Registrations &amp; Attendance</a>
         </li>
-<<<<<<< HEAD
         <li class="nav-item"><a class="nav-link" href="login.php">Logout</a></li>
-=======
-        <li class="nav-item"><a class="nav-link" href="OrganizerLogin.php">Logout</a></li>
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
       </ul>
     </div>
   </nav>

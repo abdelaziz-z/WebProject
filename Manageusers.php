@@ -2,11 +2,12 @@
 <html lang="en">
 
 <head>
+  <script src="theme.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CampusPulse - Manage Users</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="style.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet"><script src="theme.js"></script>
 </head>
 
 <body>
@@ -15,11 +16,7 @@
     <div class="container">
       <h1 class="display-5 fw-bold">CampusPulse</h1>
       <p class="lead fst-italic">Your Campus, Your Events!</p>
-<<<<<<< HEAD
       <a href="AdminDashboard.php" class="btn btn-outline-light btn-sm">&laquo; Back to Admin Dashboard</a>
-=======
-      <a href="Admindashboard.php" class="btn btn-outline-light btn-sm">&laquo; Back to Admin Dashboard</a>
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
     </div>
   </header>
 
@@ -28,11 +25,7 @@
     <h2>Manage Users</h2>
     <p class="text-muted">See everyone on the platform, block accounts and remove users.</p>
 
-<<<<<<< HEAD
     <form action="ManageUsers.php" method="get" class="row g-2 mb-4">
-=======
-    <form action="Manageusers.php" method="get" class="row g-2 mb-4">
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
       <div class="col-md-5">
         <input type="text" name="search" class="form-control" placeholder="Search by name or ID...">
       </div>
@@ -117,11 +110,7 @@
         <div class="card shadow border-0">
           <div class="card-body p-4">
             <h3 class="h4 mb-4">Add an Organizer or Admin</h3>
-<<<<<<< HEAD
             <form action="ManageUsers.php" method="post">
-=======
-            <form action="Manageusers.php" method="post">
->>>>>>> 84819c66d7ca3478999b084889cea37a0ba56cb7
 
               <div class="mb-3">
                 <label for="full_name" class="form-label fw-bold">Full Name:</label>
