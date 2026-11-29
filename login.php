@@ -1,4 +1,7 @@
 <?php
+
+require 'remember.php';
+
 echo "VERSION 2 - method: " . $_SERVER['REQUEST_METHOD'];
 session_start();
 require 'db.php';
@@ -69,6 +72,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                      <?php endif; ?>
 
                          <form action="login.php" method="post">
+                            <div class="form-check mb-3">
+  <input class="form-check-input" type="checkbox" name="remember" id="remember">
+  <label class="form-check-label" for="remember">Remember me for 30 days</label>
+</div>
                             <div class="mb-3">
                                 <label for="student_id" class="form-label fw-bold">Student ID:</label>
                                 <input type="text" class="form-control" id="student_id" name="student_id" required>
@@ -87,6 +94,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         <h3 class="h5">New Student? Sign Up!</h3>
                         <a href="signup.php" class="btn btn-outline-primary w-100 mt-2">Sign up</a>
                         <a  class = "btn btn-outline-primary w-100 mt-2" href="OrganizorLogin.php">OrganizorLogin</a>
+                         <a  class = "btn btn-outline-primary w-100 mt-2" href="AdminLogin.php">AdminLogin</a>
                         
 
                     </div>

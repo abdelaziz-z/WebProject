@@ -36,6 +36,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <html lang="en">
 
 <head>
+  <script>
+  (function () {
+    var saved = localStorage.getItem('theme');
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-bs-theme', saved || (prefersDark ? 'dark' : 'light'));
+  })();
+</script>
   <script src="theme.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -98,7 +105,24 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <p class="text-center fst-italic mt-4 mb-0">Explore. Participate. Connect.</p>
 
   </div>
+<script>
+  const btn = document.getElementById('theme-toggle');
+  const root = document.documentElement;
 
+  function render() {
+    const dark = root.getAttribute('data-bs-theme') === 'dark';
+    btn.textContent = dark ? '☀️ Light' : '🌙 Dark';
+  }
+
+  btn.addEventListener('click', () => {
+    const next = root.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-bs-theme', next);
+    localStorage.setItem('theme', next);
+    render();
+  });
+
+  render();
+</script>
 </body>
 
 </html>

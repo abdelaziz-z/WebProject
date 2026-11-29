@@ -1,5 +1,7 @@
 body {
-    background-color: #f4f6fb;
+    background-color: var(--bs-body-bg);
+    color: var(--bs-body-color);
+
 }
 
 .navbar-brand {
@@ -12,4 +14,46 @@ body {
 
 [data-bs-theme="dark"] .card-footer.bg-white {
     background-color: transparent !important;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(180deg, #2f80ff, #0d6efd);
+    color: #fff;
+}
+
+[data-bs-theme="dark"] .hero {
+    background: linear-gradient(180deg, #14284d, #0c3a82);
+}
+
+/* Hardcoded light backgrounds */
+[data-bs-theme="dark"] .bg-white,
+[data-bs-theme="dark"] .bg-light {
+    background-color: var(--bs-body-bg) !important;
+}
+
+/* Yellow "Event of the Week" header and accents */
+[data-bs-theme="dark"] .card-header.bg-warning {
+    background-color: #d4a30a !important;
+    color: #111;
+}
+
+/* Blue banner: keep the bright blue in light mode, a deeper blue in dark mode */
+[data-bs-theme="dark"] .hero {
+    background: linear-gradient(180deg, #14284d, #0c3a82) !important;
+}
+
+/* "Event of the Week" header: dark text on the yellow, readable in both modes */
+.card-header.bg-warning {
+    color: #212529 !important;
+}
+
+/* Any leftover hardcoded light backgrounds */
+[data-bs-theme="dark"] .bg-white,
+[data-bs-theme="dark"] .bg-light {
+    background-color: var(--bs-body-bg) !important;
+}
+
+body {
+    outline: 10px solid red !important;
 }

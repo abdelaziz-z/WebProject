@@ -2,6 +2,13 @@
 <html lang="en">
 
 <head>
+  <script>
+  (function () {
+    var saved = localStorage.getItem('theme');
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-bs-theme', saved || (prefersDark ? 'dark' : 'light'));
+  })();
+</script>
   <script src="theme.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -20,11 +27,12 @@
         <li class="nav-item"><a class="nav-link" href="events.php">All Events</a></li>
         <li class="nav-item"><a class="nav-link" href="AboutUs.php">About Us</a></li>
         <li class="nav-item"><a class="nav-link" href="ContactUs.php">Contact Us</a></li>
-        <li class="nav-item"><a class="nav-link" href="StudentDashboard.php">Student Dashboard</a></li>
-        <li class="nav-item"><a class="nav-link" href="OrganizorLogin.php">Organizer Login</a></li>
-        <li class="nav-item"><a class="nav-link" href="Admindashboard.php">Admin Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="StudentDashboard.php">Student Dashboard</a></li>  
         <li class="nav-item"><a class="nav-link" href="login.php">Logout</a></li><li class="nav-item ms-2"><button type="button" class="btn btn-outline-light btn-sm" data-theme-toggle></button></li>
       <li class="nav-item"><a class="nav-link" href="Feedback.php">Feedback</a></li>
+      <button id="theme-toggle" class="btn btn-outline-light btn-sm ms-2" type="button" aria-label="Toggle dark mode">
+  🌙 Dark
+</button>
       </ul>
     </div>
   </nav>
@@ -248,6 +256,24 @@
       timer = setTimeout(doSearch, 300);
     });
   </script>
+  <script>
+  const themeBtn = document.getElementById('theme-toggle');
+  const root = document.documentElement;
+
+  function updateThemeButton() {
+    const dark = root.getAttribute('data-bs-theme') === 'dark';
+    themeBtn.textContent = dark ? '☀️ Light' : '🌙 Dark';
+  }
+
+  themeBtn.addEventListener('click', () => {
+    const next = root.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-bs-theme', next);
+    localStorage.setItem('theme', next);
+    updateThemeButton();
+  });
+
+  updateThemeButton();
+</script>
 
 </body>
 

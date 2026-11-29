@@ -2,6 +2,19 @@
 <html lang="en">
 
 <head>
+  <script>
+  (function () {
+    var saved = localStorage.getItem('theme');
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-bs-theme', saved || (prefersDark ? 'dark' : 'light'));
+  })();
+</script><script>
+  (function () {
+    var saved = localStorage.getItem('theme');
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-bs-theme', saved || (prefersDark ? 'dark' : 'light'));
+  })();
+</script>
   <script src="theme.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -94,7 +107,24 @@
   <footer class="bg-dark text-white text-center py-3">
     <p class="mb-0"><em>Explore. Participate. Connect.</em></p>
   </footer>
+<script>
+  const btn = document.getElementById('theme-toggle');
+  const root = document.documentElement;
 
+  function render() {
+    const dark = root.getAttribute('data-bs-theme') === 'dark';
+    btn.textContent = dark ? '☀️ Light' : '🌙 Dark';
+  }
+
+  btn.addEventListener('click', () => {
+    const next = root.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-bs-theme', next);
+    localStorage.setItem('theme', next);
+    render();
+  });
+
+  render();
+</script>
 </body>
 
 </html>
